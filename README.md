@@ -53,24 +53,11 @@
 <br>
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SajagIN&theme=dracula&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="165">
+<img src="https://github-stats-extended.vercel.app/api?username=SajagIN&theme=dracula&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="165">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SajagIN&theme=dracula&hide_border=true" height="165">
-
+<img src="https://github-trophy-jagratadeb.vercel.app/?username=SajagIN&theme=dracula&no-frame=false&margin-w=8&row=2&column=4" />
 </div>
 </details>
-
-<br/>
-
-<details id="trophies">
-<summary><h2>🏆 GitHub Trophies</h2></summary>
-<br>
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SajagIN&theme=dracula&no-frame=false&margin-w=8&row=2&column=4" />
-
-</div>
-</details>
-
 <br/>
 
 <details id="spotify">
